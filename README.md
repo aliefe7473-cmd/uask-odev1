@@ -1,3 +1,5 @@
+Bu satır commit denemesi için eklendi.
+
 # UASK Ödev 1 — Otonom Tarım İlaçlama Dronu
 
 ## 1. Proje Tanıtımı
